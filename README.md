@@ -16,9 +16,9 @@
 
 ### About Me
 
-I'm a Software Engineering student based in Addis Ababa, Ethiopia, who enjoys building **end-to-end systems that bridge hardware, AI, and clean user interfaces** — from ESP32 firmware and computer-vision backends to modern React/Next.js web apps and Expo mobile apps.
+I'm a Software Engineering student based in Addis Ababa, Ethiopia, who enjoys building **end-to-end systems that bridge hardware, AI, and clean user interfaces**: from ESP32 firmware and computer-vision backends to modern React/Next.js web apps and Expo mobile apps.
 
-- 🔭 Currently building **Campus Patrol Robot** — an offline-first autonomous/manual patrol platform combining dual ESP32 boards, FastAPI + SQLite + OpenCV ML inference, an interactive Three.js 3D digital twin, and an Expo Android app.
+- 🔭 Currently building **Campus Patrol Robot**, an offline-first autonomous/manual patrol platform combining dual ESP32 boards, FastAPI + SQLite + OpenCV ML inference, an interactive Three.js 3D digital twin, and an Expo Android app.
 - 🌱 Focused on **full-stack TypeScript**, **practical machine learning**, **real-time WebSockets**, and **embedded IoT systems**.
 - 🎯 Open to **software engineering internships, collaborations, and hackathon projects**.
 
