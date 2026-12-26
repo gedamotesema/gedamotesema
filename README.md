@@ -6,6 +6,7 @@
 
 📍 Addis Ababa, Ethiopia
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gedamotesema.github.io/gedamo-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gedamo-tesema-8087b9362/)
 [![Email](https://img.shields.io/badge/Email-tesemagedamo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tesemagedamo@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-gedamotesema-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gedamotesema)
