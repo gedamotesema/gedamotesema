@@ -16,9 +16,10 @@
 
 ### About Me
 
-I'm a Software Engineering student based in Addis Ababa, Ethiopia, who enjoys building **end-to-end systems that bridge hardware, AI, and clean user interfaces**: from ESP32 firmware and computer-vision backends to modern React/Next.js web apps and Expo mobile apps.
+I'm a Software Engineering student based in Addis Ababa, Ethiopia, who enjoys building **end-to-end systems that bridge hardware, AI, payments, and clean user interfaces**: from ESP32 firmware and computer-vision backends to production-style full-stack web and Expo mobile apps.
 
 - 🔭 Currently building **Campus Patrol Robot**, an offline-first autonomous/manual patrol platform combining dual ESP32 boards, FastAPI + SQLite + OpenCV ML inference, an interactive Three.js 3D digital twin, and an Expo Android app.
+- 💼 Built real-world Ethiopian community & commerce apps including **Yastewawku** (micro-creator marketing platform) and **Digital-Edir** (full-stack Edir association management + Chapa payment integration).
 - 🌱 Focused on **full-stack TypeScript**, **practical machine learning**, **real-time WebSockets**, and **embedded IoT systems**.
 - 🎯 Open to **software engineering internships, collaborations, and hackathon projects**.
 
@@ -28,7 +29,10 @@ I'm a Software Engineering student based in Addis Ababa, Ethiopia, who enjoys bu
 
 | Project | What it does | Tech Stack |
 | :--- | :--- | :--- |
-| **[campus-patrol-robot](https://github.com/gedamotesema/campus-patrol-robot)** | Local, offline-first campus patrol robot system with live camera streaming, 4 road detections, offline face watch matching, automated audio warnings, Three.js 3D digital twin + ultrasonic radar, role-based web dashboard, and Expo Android app. | `Python` `FastAPI` `SQLite` `OpenCV` `React` `TypeScript` `Three.js` `Expo` `ESP32` |
+| **[Yastewawku](https://github.com/gedamotesema/Yastewawku)** · [Live Demo](https://yastewawku-brand.vercel.app) | Ethiopian micro-creator marketing platform monorepo featuring a backend API, brand dashboard, creator miniapp, creator portal, and Playwright E2E tests. | `TypeScript` `Node.js` `React` `Playwright` `Vercel` |
+| **[Digital-Edir](https://github.com/gedamotesema/Digital-Edir)** | Production-ready management platform for Ethiopian Edir mutual-aid associations with member CRUD, contributions, funeral case disbursements, attendance, financial reports, API docs, and Docker Compose setup. | `TypeScript` `Node.js` `Express` `MongoDB` `React` `Vite` `Tailwind CSS` `Docker` |
+| **[Edir-chapa_intg](https://github.com/gedamotesema/Edir-chapa_intg)** | Digital monthly contribution collection demo for Edir groups integrated with the Chapa payment gateway. | `JavaScript` `Node.js` `Express` `Chapa` |
+| **[campus-patrol-robot](https://github.com/gedamotesema/campus-patrol-robot)** | Offline-first campus patrol robot system with live camera streaming, 4 road detections, offline face watch matching, automated audio warnings, Three.js 3D digital twin + ultrasonic radar, role-based web dashboard, and Expo Android app. | `Python` `FastAPI` `SQLite` `OpenCV` `React` `TypeScript` `Three.js` `Expo` `ESP32` |
 | **[Wachemo-weather-station](https://github.com/gedamotesema/Wachemo-weather-station)** | IoT weather monitoring station for Wachemo University using ESP32 sensors (DHT11 + BMP280), Node.js backend, React web dashboard, and Expo mobile app. | `ESP32` `Node.js` `React` `Expo` `IoT` |
 | **[ONLINE-HOUSE-AND-PROPERTY-BROKER-SYSTEM-](https://github.com/gedamotesema/ONLINE-HOUSE-AND-PROPERTY-BROKER-SYSTEM-)** | Full-stack web platform for property listings, broker/user dashboards, messaging, and account management. | `PHP` `SQL` `JavaScript` `HTML` `CSS` |
 | **[TRUTH](https://github.com/gedamotesema/TRUTH)** | Modern web application built with Next.js and TypeScript. | `Next.js` `TypeScript` `React` |
@@ -55,14 +59,19 @@ I'm a Software Engineering student based in Addis Ababa, Ethiopia, who enjoys bu
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Expo](https://img.shields.io/badge/Expo%20%2F%20React%20Native-000020?style=flat-square&logo=expo&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
-**Backend, Data & Tools**
+**Backend, Data & DevOps**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 **Embedded & IoT**
