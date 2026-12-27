@@ -7,6 +7,7 @@
 Addis Ababa, Ethiopia · 4th Year Software Engineering, Wachemo University
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Site-d4a34f?style=for-the-badge&logo=googlechrome&logoColor=140f08)](https://gedamotesema.github.io/gedamo-portfolio/)
+[![Resume](https://img.shields.io/badge/Resume-Download%20PDF-52845e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://gedamotesema.github.io/gedamo-portfolio/assets/Gedamo-Tesema-Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gedamo-tesema-8087b9362/)
 [![Email](https://img.shields.io/badge/Email-tesemagedamo%40gmail.com-c85c3f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tesemagedamo@gmail.com)
 
@@ -19,8 +20,9 @@ Addis Ababa, Ethiopia · 4th Year Software Engineering, Wachemo University
 I'm **Gedamo Tesema**, a Software Developer at **Jamii.one Ethiopia** and an **AI & Machine Learning Engineer** based in Addis Ababa. I build end-to-end systems where practical ML, clean interfaces, payments, and physical hardware meet real operational needs.
 
 - **AI & ML Engineering:** YOLO detection & road segmentation pipelines, offline OpenCV YuNet + SFace face recognition, temporal behavior tracking, dataset validation, and FastAPI inference servers.
-- **Work:** Software Developer at **Jamii.one Ethiopia** (operations, field program coordination, and Node.js / GraphQL / React internal tooling).
-- **Education:** 4th Year B.Sc. Software Engineering, **Wachemo University**.
+- **Work:** **Jamii.one Ethiopia** (`Jun 2022 - Present`): Software Engineer, Digitization & Communication Manager, formerly Technical Support & Digitization Officer (internal tooling with Node.js / TypeScript / GraphQL / React and field operations).
+- **Independent / Freelance:** **Senior Software Engineer** (`Sep 2023 - Present`): full-stack web & mobile platforms, AI/ML computer vision, FinTech/Chapa integrations, E-Health Management Systems, and Restaurant Management Systems.
+- **Education:** B.Sc. Computer Software Engineering (4th Year, `Sep 2023 - Jun 2028`), **Wachemo University**.
 - **Open to:** AI/ML engineering roles, full-stack collaborations, internships, and ambitious hackathon builds.
 
 ---
@@ -80,6 +82,7 @@ I'm **Gedamo Tesema**, a Software Developer at **Jamii.one Ethiopia** and an **A
 ### Let's Connect
 
 - **Portfolio:** [gedamotesema.github.io/gedamo-portfolio](https://gedamotesema.github.io/gedamo-portfolio/)
+- **Resume (PDF):** [Download Gedamo-Tesema-Resume.pdf](https://gedamotesema.github.io/gedamo-portfolio/assets/Gedamo-Tesema-Resume.pdf)
 - **LinkedIn:** [linkedin.com/in/gedamo-tesema-8087b9362](https://www.linkedin.com/in/gedamo-tesema-8087b9362/)
 - **Email (Main):** [tesemagedamo@gmail.com](mailto:tesemagedamo@gmail.com)
 - **Email (University):** [gedaforschoolstuff@gmail.com](mailto:gedaforschoolstuff@gmail.com)
